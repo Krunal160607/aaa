@@ -1,0 +1,447 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Krunalsinh Dodiya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-loading">
+  <div id="loader-overlay" aria-hidden="true">
+    <div class="loader-grid"></div>
+    <div class="loader-particles" id="loaderParticles"></div>
+    <div class="loader-shell">
+      <div class="spinner-container" aria-hidden="true">
+        <div class="spinner-ring"></div>
+        <div class="spinner-ring"></div>
+        <div class="spinner-ring"></div>
+        <div class="spinner-dot"></div>
+      </div>
+      <p class="loader-name">Krunalsinh Dodiya</p>
+      <p class="loader-tagline">Creative Developer</p>
+      <div class="progress-container" aria-hidden="true">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+      <p class="progress-text" id="progressText">0%</p>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#about-content">Skip to content</a>
+  <div class="bg-blur bg-blur-left"></div>
+  <div class="bg-blur bg-blur-right"></div>
+
+  <nav class="reveal" id="about" aria-label="Primary Navigation">
+    <div class="nav-logo">
+      PORTFOLIO
+      <span>Krunalsinh Dodiya</span>
+    </div>
+    <ul class="nav-links">
+      <li><a class="active" href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#contact" class="nav-cta">Let's Work</a></li>
+    </ul>
+  </nav>
+
+  <main class="hero" id="about-content">
+    <section class="hero-left reveal" aria-labelledby="intro-title">
+      <p class="hero-tag"><span class="dot"></span>Creative Developer</p>
+      <h2 id="intro-title">
+        Hi, I'm
+        <span class="hero-name typing-name" data-text="Krunalsinh Dodiya" aria-label="Krunalsinh Dodiya"></span>
+      </h2>
+      <p class="intro">
+        I build modern, clean, and high-performance websites with a strong focus on visual design and user experience.
+      </p>
+      <div class="hero-buttons">
+        <a class="btn primary" href="#projects">
+          View My Work
+          <span class="btn-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" role="img" focusable="false">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </span>
+        </a>
+        <a class="btn ghost" href="#contact">
+          Contact Me
+          <span class="btn-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" role="img" focusable="false">
+              <path d="M4 7h16v10H4zM4 8l8 6 8-6" />
+            </svg>
+          </span>
+        </a>
+      </div>
+
+      <div class="stack">
+        <p>TECH STACK</p>
+        <ul>
+          <li>
+            <span class="tech-icon html" aria-hidden="true">
+              <svg viewBox="0 0 24 24" role="img" focusable="false">
+                <path d="M4 3l1.5 17L12 22l6.5-2L20 3H4zm12.2 4l-.2 2H9l.2 2h6.6l-.6 6.1L12 18l-3.1-.9-.2-2.2h2l.1 1 1.2.4 1.3-.4.2-2.3H7.4L6.8 7h9.4z" />
+              </svg>
+            </span>
+            HTML
+          </li>
+          <li>
+            <span class="tech-icon css" aria-hidden="true">
+              <svg viewBox="0 0 24 24" role="img" focusable="false">
+                <path d="M4 3l1.5 17L12 22l6.5-2L20 3H4zm12.1 4l-.2 2H9.4l.2 2h6.2l-.6 6.1L12 18l-3.2-.9-.2-2.2h2.1l.1 1 1.2.4 1.2-.4.2-2.3H7.6L7 7h9.1z" />
+              </svg>
+            </span>
+            CSS
+          </li>
+          <li>
+            <span class="tech-icon js" aria-hidden="true">
+              <svg viewBox="0 0 24 24" role="img" focusable="false">
+                <path d="M3 3h18v18H3V3zm10.8 13.8c.4.7 1 1.2 2.2 1.2 1 0 1.6-.5 1.6-1.2 0-.9-.7-1.2-1.8-1.7l-.6-.2c-1.7-.7-2.8-1.6-2.8-3.4 0-1.7 1.3-3 3.3-3 1.4 0 2.4.5 3.1 1.8l-1.7 1.1c-.4-.7-.8-1-1.4-1-.6 0-1 .4-1 .9 0 .6.4.9 1.3 1.3l.6.2c2 .8 3.1 1.6 3.1 3.6 0 2.1-1.6 3.2-3.9 3.2-2.2 0-3.5-1-4.2-2.4l1.8-1zM8.5 17.1c.4.6.7 1.1 1.6 1.1.8 0 1.3-.3 1.3-1.4V9h2.2v7.8c0 2.4-1.4 3.5-3.4 3.5-1.8 0-2.8-.9-3.3-2l1.6-1.2z" />
+              </svg>
+            </span>
+            JavaScript
+          </li>
+          <li>
+            <span class="tech-icon react" aria-hidden="true">
+              <svg viewBox="0 0 24 24" role="img" focusable="false">
+                <circle cx="12" cy="12" r="1.8" />
+                <ellipse cx="12" cy="12" rx="9" ry="3.8" />
+                <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(60 12 12)" />
+                <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(120 12 12)" />
+              </svg>
+            </span>
+            React
+          </li>
+          <li>
+            <span class="tech-icon node" aria-hidden="true">
+              <svg viewBox="0 0 24 24" role="img" focusable="false">
+                <path d="M12 2l8 4.6v10.8L12 22l-8-4.6V6.6L12 2zm0 2.2L6 7.3v9.4l6 3.5 6-3.5V7.3l-6-3.1zm-3 4.5h2.1c2.4 0 3.8 1.4 3.8 3.6s-1.4 3.6-3.8 3.6H9V8.7zm2 1.7v3.8h.9c1.2 0 1.9-.7 1.9-1.9s-.7-1.9-1.9-1.9H11z" />
+              </svg>
+            </span>
+            Node.js
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="hero-right reveal">
+      <div class="photo-ring">
+        <img src="IMG-20250615-WA0050.jpg" alt="Portrait of Krunalsinh Dodiya" loading="eager" decoding="async" />
+      </div>
+    </section>
+  </main>
+
+  <section class="projects reveal" id="projects">
+    <div class="projects-head">
+      <h3>Featured Projects</h3>
+      <a class="view-all" href="#projects">View All Projects &rarr;</a>
+    </div>
+    <div class="project-grid">
+      <article class="card reveal">
+        <div class="card-art art-one"></div>
+        <h4>Modern Landing Page</h4>
+        <p>A modern landing page with smooth animations and fully responsive layout.</p>
+        <div class="tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+        <a class="card-link" href="#projects" aria-label="Open Modern Landing Page project">
+          <svg viewBox="0 0 24 24" role="img" focusable="false" aria-hidden="true">
+            <path d="M8 8h8v8M16 8l-9 9" />
+          </svg>
+        </a>
+      </article>
+      <article class="card reveal">
+        <div class="card-art art-two"></div>
+        <h4>Portfolio Dashboard</h4>
+        <p>Portfolio dashboard with dark mode interface and clean typography.</p>
+        <div class="tags">
+          <span>React</span>
+          <span>Chart.js</span>
+          <span>Tailwind CSS</span>
+        </div>
+        <a class="card-link" href="#projects" aria-label="Open Portfolio Dashboard project">
+          <svg viewBox="0 0 24 24" role="img" focusable="false" aria-hidden="true">
+            <path d="M8 8h8v8M16 8l-9 9" />
+          </svg>
+        </a>
+      </article>
+      <article class="card reveal">
+        <div class="card-art art-three"></div>
+        <h4>E-commerce Concept</h4>
+        <p>E-commerce concept design focused on speed and user-friendly experience.</p>
+        <div class="tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+        <a class="card-link" href="#projects" aria-label="Open E-commerce Concept project">
+          <svg viewBox="0 0 24 24" role="img" focusable="false" aria-hidden="true">
+            <path d="M8 8h8v8M16 8l-9 9" />
+          </svg>
+        </a>
+      </article>
+    </div>
+  </section>
+
+  <footer id="contact" class="site-footer reveal">
+    <div class="footer-top">
+      <div>
+        <h4>Krunalsinh Dodiya</h4>
+        <p>Creative Developer building clean, modern web experiences.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div>
+        <p>Email: <a class="mail-link" href="mailto:krunalsinh@email.com">krunalsinh@email.com</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Krunalsinh Dodiya. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const loader = document.getElementById("loader-overlay");
+    const progressBar = document.getElementById("progressBar");
+    const progressText = document.getElementById("progressText");
+    const particleContainer = document.getElementById("loaderParticles");
+    const particleColors = ["#3b82f6", "#8b5cf6", "#06b6d4"];
+
+    let progress = 0;
+    let currentStage = 0;
+
+    const stages = [
+      { target: 25, speed: 42 },
+      { target: 50, speed: 34 },
+      { target: 75, speed: 48 },
+      { target: 94, speed: 34 },
+      { target: 100, speed: 20 }
+    ];
+
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const lowPowerDevice =
+      (navigator.deviceMemory && navigator.deviceMemory <= 4) ||
+      navigator.hardwareConcurrency <= 4 ||
+      window.matchMedia("(max-width: 760px)").matches;
+    const heroName = document.querySelector(".typing-name");
+    let hasStartedHeroNameTyping = false;
+
+    const startHeroNameTyping = () => {
+      if (!heroName || hasStartedHeroNameTyping) {
+        return;
+      }
+
+      const fullText = heroName.dataset.text || "";
+      if (!fullText) {
+        return;
+      }
+
+      hasStartedHeroNameTyping = true;
+      let charIndex = 0;
+      heroName.textContent = "";
+      heroName.classList.add("is-typing");
+
+      if (prefersReducedMotion) {
+        heroName.textContent = fullText;
+        heroName.classList.remove("is-typing");
+        return;
+      }
+
+      const typeDelay = lowPowerDevice ? 100 : 80;
+      const eraseDelay = lowPowerDevice ? 55 : 42;
+      const holdBeforeErase = 1200;
+      const holdBeforeRetype = 260;
+
+      const typeForward = () => {
+        charIndex += 1;
+        heroName.textContent = fullText.slice(0, charIndex);
+
+        if (charIndex >= fullText.length) {
+          window.setTimeout(eraseBackward, holdBeforeErase);
+          return;
+        }
+
+        window.setTimeout(typeForward, typeDelay);
+      };
+
+      const eraseBackward = () => {
+        charIndex -= 1;
+        heroName.textContent = fullText.slice(0, Math.max(0, charIndex));
+
+        if (charIndex <= 0) {
+          window.setTimeout(typeForward, holdBeforeRetype);
+          return;
+        }
+
+        window.setTimeout(eraseBackward, eraseDelay);
+      };
+
+      typeForward();
+    };
+
+    const createLoaderParticles = () => {
+      particleContainer.innerHTML = "";
+      const particleCount = prefersReducedMotion ? 0 : lowPowerDevice ? 10 : 24;
+
+      for (let i = 0; i < particleCount; i += 1) {
+        const p = document.createElement("div");
+        p.className = "l-particle";
+        p.style.left = `${Math.random() * 100}%`;
+        p.style.animationDelay = `${Math.random() * 3.5}s`;
+        p.style.animationDuration = `${2.8 + Math.random() * 2.5}s`;
+        p.style.background = particleColors[Math.floor(Math.random() * particleColors.length)];
+        const size = 2 + Math.random() * 2.6;
+        p.style.width = `${size}px`;
+        p.style.height = `${size}px`;
+        particleContainer.appendChild(p);
+      }
+    };
+
+    const hideLoader = () => {
+      loader.classList.add("exit");
+
+      window.setTimeout(() => {
+        loader.style.display = "none";
+        document.body.classList.remove("is-loading");
+        startHeroNameTyping();
+      }, 900);
+    };
+
+    const animateLoaderProgress = () => {
+      if (currentStage >= stages.length) {
+        window.setTimeout(hideLoader, 350);
+        return;
+      }
+
+      const stage = stages[currentStage];
+      const stepTimer = window.setInterval(() => {
+        progress += 1;
+        progressBar.style.width = `${progress}%`;
+        progressText.textContent = `${progress}%`;
+
+        if (progress >= stage.target) {
+          window.clearInterval(stepTimer);
+          currentStage += 1;
+          window.setTimeout(animateLoaderProgress, 100 + Math.random() * 180);
+        }
+      }, stage.speed);
+    };
+
+    if (loader && progressBar && progressText && particleContainer) {
+      createLoaderParticles();
+
+      if (prefersReducedMotion) {
+        progressBar.style.width = "100%";
+        progressText.textContent = "100%";
+        window.setTimeout(hideLoader, 120);
+      } else {
+        window.setTimeout(animateLoaderProgress, 420);
+      }
+    }
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const navLinks = [...document.querySelectorAll('nav .nav-links a[href^="#"]:not(.nav-cta)')];
+    const navSections = navLinks
+      .map((link) => {
+        const id = link.getAttribute("href");
+        const section = id ? document.querySelector(id) : null;
+        return section ? { link, section } : null;
+      })
+      .filter(Boolean);
+
+    const setActiveLink = (activeId) => {
+      navSections.forEach(({ link, section }) => {
+        link.classList.toggle("active", section.id === activeId);
+      });
+    };
+
+    if (navSections.length) {
+      let sectionOffsets = [];
+      let scrollTicking = false;
+
+      const recomputeOffsets = () => {
+        sectionOffsets = navSections.map(({ section }) => ({
+          id: section.id,
+          top: section.offsetTop
+        }));
+      };
+
+      const updateActiveLinkOnScrollOptimized = () => {
+        scrollTicking = false;
+
+        if (!sectionOffsets.length) {
+          return;
+        }
+
+        const marker = window.scrollY + window.innerHeight * 0.35;
+        let currentId = sectionOffsets[0].id;
+
+        sectionOffsets.forEach(({ id, top }) => {
+          if (top <= marker) {
+            currentId = id;
+          }
+        });
+
+        setActiveLink(currentId);
+      };
+
+      const queueScrollUpdate = () => {
+        if (!scrollTicking) {
+          scrollTicking = true;
+          window.requestAnimationFrame(updateActiveLinkOnScrollOptimized);
+        }
+      };
+
+      recomputeOffsets();
+      window.addEventListener("resize", recomputeOffsets, { passive: true });
+      window.addEventListener("load", () => {
+        recomputeOffsets();
+        queueScrollUpdate();
+      });
+      window.addEventListener("scroll", queueScrollUpdate, { passive: true });
+
+      navLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          const id = link.getAttribute("href");
+          if (id) {
+            setActiveLink(id.replace("#", ""));
+            window.setTimeout(() => {
+              recomputeOffsets();
+              queueScrollUpdate();
+            }, 200);
+          }
+        });
+      });
+    }
+
+    const revealElements = document.querySelectorAll(".reveal");
+    if (revealElements.length) {
+      const revealObserver = new IntersectionObserver(
+        (entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("show");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+
+      revealElements.forEach((element) => revealObserver.observe(element));
+    }
+
+    if (!document.body.classList.contains("is-loading")) {
+      startHeroNameTyping();
+    }
+  </script>
+</body>
+</html>
